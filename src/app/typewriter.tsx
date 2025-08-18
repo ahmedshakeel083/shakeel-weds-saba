@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import { delay } from "framer-motion/dom";
 
 export const sentenceVariants = {
   hidden: {},
